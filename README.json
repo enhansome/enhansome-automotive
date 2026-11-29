@@ -17,7 +17,7 @@
                 "id": 381042777,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-18T00:58:03Z",
+                "last_commit": "2026-11-28T14:00:51Z",
                 "open_issues": 0,
                 "owner": "autoas",
                 "repo": "as",
@@ -371,7 +371,7 @@
             "open_issues": 8,
             "owner": "jaredthecoder",
             "repo": "awesome-vehicle-security",
-            "stars": 4803,
+            "stars": 4805,
             "topics": [
               "automotive",
               "awesome",
@@ -444,7 +444,7 @@
             "open_issues": 286,
             "owner": "fffaraz",
             "repo": "awesome-cpp",
-            "stars": 74665,
+            "stars": 74679,
             "topics": [
               "awesome",
               "awesome-list",
@@ -475,10 +475,10 @@
             "language": null,
             "license": "Unlicense",
             "last_commit": "2026-10-10T10:02:00Z",
-            "open_issues": 34,
+            "open_issues": 36,
             "owner": "nhivp",
             "repo": "Awesome-Embedded",
-            "stars": 9379,
+            "stars": 9380,
             "topics": [
               "ai",
               "autosar",
@@ -572,7 +572,7 @@
             "open_issues": 0,
             "owner": "ligurio",
             "repo": "sqa-wiki",
-            "stars": 2325,
+            "stars": 2324,
             "topics": [
               "courses",
               "ebooks",
@@ -602,11 +602,11 @@
                 "id": 39840932,
                 "language": "C++",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-28T08:16:55Z",
-                "open_issues": 572,
+                "last_commit": "2026-11-28T22:11:15Z",
+                "open_issues": 570,
                 "owner": "google",
                 "repo": "googletest",
-                "stars": 39797,
+                "stars": 39800,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:06:29.835Z"
@@ -623,11 +623,11 @@
                 "id": 39840932,
                 "language": "C++",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-28T08:16:55Z",
-                "open_issues": 572,
+                "last_commit": "2026-11-28T22:11:15Z",
+                "open_issues": 570,
                 "owner": "google",
                 "repo": "googletest",
-                "stars": 39797,
+                "stars": 39800,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:06:29.835Z"
@@ -683,7 +683,7 @@
                 "open_issues": 0,
                 "owner": "analysis-tools-dev",
                 "repo": "static-analysis",
-                "stars": 14931,
+                "stars": 14929,
                 "topics": [
                   "analysis",
                   "awesome-list",
@@ -741,7 +741,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:20:58.333Z",
+    "last_updated": "2026-11-29T07:53:22.717Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of delightful and free automotive engineering resources, looking for contributors ❗",
@@ -753,7 +753,7 @@
       "open_issues": 18,
       "owner": "Marcin214",
       "repo": "awesome-automotive",
-      "stars": 1166,
+      "stars": 1165,
       "topics": [
         "automotive",
         "autosar",

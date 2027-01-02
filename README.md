@@ -89,10 +89,10 @@
 
 <!-- DEAD - [EB tresos®Studio documentation ](http://read.pudn.com/downloads263/doc/1209805/EB_tresos_Studio_documentation_en.pdf) ![pdf] -->
 
-* [as](https://github.com/autoas/as) ⭐ 973 | 🐛 0 | 🌐 C | 📅 2026-11-29 ![github] - Automotive software(OSEK & AUTOSAR) and its tool-chain.
-* [autosar](https://github.com/cogu/autosar) ⭐ 503 | 🐛 3 | 🌐 Python | 📅 2026-11-26 ![github] - A set of python modules for working with AUTOSAR XML files.
+* [as](https://github.com/autoas/as) ⭐ 977 | 🐛 0 | 🌐 C | 📅 2027-01-02 ![github] - Automotive software(OSEK & AUTOSAR) and its tool-chain.
+* [autosar](https://github.com/cogu/autosar) ⭐ 504 | 🐛 0 | 🌐 Python | 📅 2026-12-29 ![github] - A set of python modules for working with AUTOSAR XML files.
 * [Arctic Core](https://github.com/Depthkernelcore/Arccore) ⭐ 51 | 🐛 0 | 🌐 C | 📅 2019-03-18 ![github] - Open source AUTOSAR embedded platform.
-* [autosar-framework](https://github.com/myGiter/autosar-framework) ⭐ 47 | 🐛 0 | 🌐 C++ | 📅 2015-03-13 ![github] - Master-Thesis - Framework für wiederverwendbare Autosar Basis-Software-Module.
+* [autosar-framework](https://github.com/myGiter/autosar-framework) ⭐ 46 | 🐛 0 | 🌐 C++ | 📅 2015-03-13 ![github] - Master-Thesis - Framework für wiederverwendbare Autosar Basis-Software-Module.
 * [Introduction to Autosar](https://elearning.vector.com/mod/page/view.php?id=437) - Vector Informatik, e-learning module.
 * <details>
   <summary>Suppliers of AUTOSAR standard software - Click to expand <img src="media/icons/warning.png" height="18"/>
@@ -117,7 +117,7 @@
 
 ### OSEK/VDX
 
-* [Trampoline](https://github.com/TrampolineRTOS/trampoline) ⭐ 764 | 🐛 22 | 🌐 C | 📅 2026-10-19 ![github] - Implementation (LGPL license).
+* [Trampoline](https://github.com/TrampolineRTOS/trampoline) ⭐ 768 | 🐛 22 | 🌐 C | 📅 2026-10-19 ![github] - Implementation (LGPL license).
 * [FreeOSEK](https://github.com/ciaa/firmware_v1) ⭐ 129 | 🐛 103 | 🌐 C | 📅 2020-10-29 ![github] - Implementation (BSD license).
 * [Chalandi Amine OSEK 2.2.3](https://github.com/Chalandi/OSEK) ⭐ 36 | 🐛 0 | 🌐 C | 📅 2023-05-17 ![github] -  Implementation for ARM Cortex M3.
 * [ev3OSEK](https://github.com/ev3osek/ev3osek) ⭐ 13 | 🐛 2 | 🌐 C | 📅 2018-07-27 ![github] - Implementation for the Mindstorms EV3 robots.
@@ -152,8 +152,8 @@
 
 ## Autonomous Driving
 
-* [Awesome Autonomous Vehicles](https://github.com/manfreddiaz/awesome-autonomous-vehicles) ⭐ 2,398 | 🐛 4 | 📅 2024-03-15 ![awesome]
-* [Awesome Autonomous Driving](https://github.com/autonomousdrivingkr/Awesome-Autonomous-Driving) ⭐ 627 | 🐛 1 | 📅 2026-09-19 ![awesome]
+* [Awesome Autonomous Vehicles](https://github.com/manfreddiaz/awesome-autonomous-vehicles) ⭐ 2,397 | 🐛 3 | 📅 2024-03-15 ![awesome]
+* [Awesome Autonomous Driving](https://github.com/autonomousdrivingkr/Awesome-Autonomous-Driving) ⭐ 628 | 🐛 5 | 📅 2026-09-19 ![awesome]
 * [Awesome Self-Driving Cars](https://github.com/philbort/awesome-self-driving-cars) ⭐ 226 | 🐛 0 | 📅 2022-04-23 ![awesome]
 
 ## Agile
@@ -170,7 +170,7 @@
 
 ### Automotive Ethernet
 
-* [vsomeip in 10 minutes](https://github.com/GENIVI/vsomeip/wiki/vsomeip-in-10-minutes) ⭐ 1,472 | 🐛 53 | 🌐 C++ | 📅 2026-11-13 - Introduction to SOME/IP based on GENIVI implementation.
+* [vsomeip in 10 minutes](https://github.com/GENIVI/vsomeip/wiki/vsomeip-in-10-minutes) ⭐ 1,476 | 🐛 62 | 🌐 C++ | 📅 2026-12-10 - Introduction to SOME/IP based on GENIVI implementation.
 * [Introduction to Automotive Ethernet](https://elearning.vector.com/mod/page/view.php?id=149) - Vector Informatik, e-learning module.
 * [Vector Automotive Ethernet Symposium 2019: Lectures](https://www.youtube.com/playlist?list=PLLKv-zcGiHJFaUFtXGcJX72EURLY8PWA9) ![video] - In 7 presentations - by Infineon, NXP, TÜV-Nord and Vector - the speakers showed the current status and solutions for the upcoming challenges, 2019
 * [A TCP/IP Tutorial](https://tools.ietf.org/html/rfc1180) ![student]  - RFC 1180, short overview on ethernet.
@@ -236,7 +236,7 @@
 
 ## Cyber Security
 
-* [Awesome Vehicle Security](https://github.com/jaredthecoder/awesome-vehicle-security) ⭐ 4,808 | 🐛 8 | 📅 2026-05-30 ![awesome] - Books, hardware, software, applications, car hacking and more.
+* [Awesome Vehicle Security](https://github.com/jaredthecoder/awesome-vehicle-security) ⭐ 4,883 | 🐛 17 | 📅 2026-05-30 ![awesome] - Books, hardware, software, applications, car hacking and more.
 * [Automotive Cybersecurity Overview](https://www.nhtsa.gov/crash-avoidance/automotive-cybersecurity) - From NHTSA (United States Department of Transportation), set of articles.
 * [Cyber Security - SIG](https://site.ieee.org/ocs-cssig/?page_id=736) - From IEEE.org, numbers of great resources.
 * [Vehicle Control Unit Security using Open Source AUTOSAR](http://publications.lib.chalmers.se/records/fulltext/219822/219822.pdf) ![pdf] - Masters Thesis in Software Engineering.
@@ -270,7 +270,7 @@
 
 ## Architecture
 
-* [Awesome Software Architecture](https://github.com/simskij/awesome-software-architecture) ⭐ 2,939 | 🐛 9 | 📅 2026-04-19 ![awesome]
+* [Awesome Software Architecture](https://github.com/simskij/awesome-software-architecture) ⭐ 2,955 | 🐛 17 | 📅 2026-04-19 ![awesome]
 * [Enterprise Architect](https://sparxsystems.com/products/ea/) - Sparx Systems - tool vendor, contains demo, tutorials and more.
 * [Gaphor](https://gaphor.org) - Open source modeling tool supporting UML and SysML.
 * `2018` [Clean Architecture: A Craftsman's Guide to Software Structure and Design](http://prof.mau.ac.ir/images/Uploaded_files/Clean%20Architecture_%20A%20Craftsman%E2%80%99s%20Guide%20to%20Software%20Structure%20and%20Design-Pearson%20Education%20\(2018\)\[7615523].PDF) ![pdf]![book] - Robert C. Martin.
@@ -310,10 +310,10 @@
 
 ## Software Development
 
-* [Awesome C++](https://github.com/fffaraz/awesome-cpp#readme) ⭐ 74,744 | 🐛 285 | 📅 2026-11-30 ![awesome]
-* [Awesome Embedded](https://github.com/nhivp/Awesome-Embedded) ⭐ 9,388 | 🐛 42 | 📅 2026-10-10 ![awesome]
+* [Awesome C++](https://github.com/fffaraz/awesome-cpp#readme) ⭐ 75,227 | 🐛 284 | 📅 2027-01-01 ![awesome]
+* [Awesome Embedded](https://github.com/nhivp/Awesome-Embedded) ⭐ 9,486 | 🐛 78 | 📅 2026-12-19 ![awesome]
 * [Awesome C](https://github.com/aleksandar-todorovic/awesome-c) ⚠️ Archived ![awesome]
-* [Awesome MATLAB](https://github.com/mikecroucher/awesome-MATLAB) ⭐ 403 | 🐛 6 | 📅 2025-04-29 ![awesome]
+* [Awesome MATLAB](https://github.com/mikecroucher/awesome-MATLAB) ⭐ 404 | 🐛 7 | 📅 2025-04-29 ![awesome]
 * [Modern Embedded Systems Programming](https://www.youtube.com/playlist?list=PLPW8O6W-1chwyTzI3BHwBLbGQoPFxPAPM) ![video]![student] - Hands-on lessons about embedded microcontrollers in C.
 * `2019` [Safe Software for Autonomous Mobility With Modern C++](https://www.youtube.com/watch?v=5WbdLUc9Jls) ![video] - Andreas Pasternak, CppCon.
 * `2019` [Writing Safety Critical Automotive C++ Software for High Performance AI Hardware](https://www.youtube.com/watch?v=F4GzsA00s5I) ![video] - Michael Wong, CppCon.
@@ -342,7 +342,7 @@
 
 ## Testing
 
-* [Awesome Software Quality](https://github.com/ligurio/awesome-software-quality#readme) ⭐ 2,324 | 🐛 0 | 📅 2023-02-01 ![awesome]
+* [Awesome Software Quality](https://github.com/ligurio/awesome-software-quality#readme) ⭐ 2,327 | 🐛 0 | 📅 2023-02-01 ![awesome]
 * [Vector Testing Symposium 2017: Lectures](https://www.youtube.com/playlist?list=PLLKv-zcGiHJEpfR5iAZBNjpl1NIpRA7Gw) ![video] - Official Vector Informatik YouTube channel.
 * [Vector Testing Symposium 2018: Lectures](https://www.youtube.com/playlist?list=PLLKv-zcGiHJFxt_WSazEXShViv_jnlu0K) ![video] - Official Vector Informatik YouTube channel.
 * `2018` [Software Testing Symposium 2018: Lectures](https://www.youtube.com/playlist?list=PLLKv-zcGiHJHCmgtUcp5YOfmNkEgiXERd) ![video] - Vector Informatik.
@@ -350,9 +350,9 @@
 
 ### Unit tests
 
-* [Google Test](https://github.com/google/googletest) ⭐ 39,816 | 🐛 574 | 🌐 C++ | 📅 2026-12-02 ![github] - Google's C++ test framework.
-* [Googletest Mocking (gMock) Framework](https://github.com/google/googletest/tree/master/googlemock) ⭐ 39,816 | 🐛 574 | 🌐 C++ | 📅 2026-12-02 ![github] - Google's framework for writing and using C++ mock classes.
-* [Fake Function Framework (fff)](https://github.com/meekrosoft/fff) ⭐ 952 | 🐛 59 | 🌐 C | 📅 2023-11-02 ![github] - Micro-framework for creating fake C functions for tests.
+* [Google Test](https://github.com/google/googletest) ⭐ 39,962 | 🐛 622 | 🌐 C++ | 📅 2026-12-31 ![github] - Google's C++ test framework.
+* [Googletest Mocking (gMock) Framework](https://github.com/google/googletest/tree/master/googlemock) ⭐ 39,962 | 🐛 622 | 🌐 C++ | 📅 2026-12-31 ![github] - Google's framework for writing and using C++ mock classes.
+* [Fake Function Framework (fff)](https://github.com/meekrosoft/fff) ⭐ 957 | 🐛 59 | 🌐 C | 📅 2023-11-02 ![github] - Micro-framework for creating fake C functions for tests.
 * [ARUnit](https://www.artop.org/arunit/) - Unit Testing of AUTOSAR Software Components.
 * [Unit Testing C Code](https://stackoverflow.com/questions/65820/unit-testing-c-code?page=1\&tab=votes#tab-top) ![stackoverflow] - Discussion with overview on available C unit test frameworks.
 
@@ -363,8 +363,8 @@
 
 ### Static analysis
 
-* [Awesome Static Analysis](https://github.com/analysis-tools-dev/static-analysis) ⭐ 14,938 | 🐛 1 | 🌐 Rust | 📅 2026-11-30 ![awesome]
-* [NaiveSystems Analyze](https://github.com/naivesystems/analyze) ⭐ 206 | 🐛 4 | 🌐 C++ | 📅 2025-12-29 - A static analysis tool for code security and compliance. Its community edition is open-source which supports MISRA C:2012, MISRA C++:2008 and AUTOSAR C++14.
+* [Awesome Static Analysis](https://github.com/analysis-tools-dev/static-analysis) ⭐ 15,002 | 🐛 7 | 🌐 Rust | 📅 2026-12-28 ![awesome]
+* [NaiveSystems Analyze](https://github.com/naivesystems/analyze) ⭐ 210 | 🐛 4 | 🌐 C++ | 📅 2025-12-29 - A static analysis tool for code security and compliance. Its community edition is open-source which supports MISRA C:2012, MISRA C++:2008 and AUTOSAR C++14.
 * [Astrée](https://www.absint.com/astree/index.htm) -  Code RuleChecker for compliance with MISRA, CWE, ISO/IEC, AUTOSAR, and SEI CERT C coding rules. Usage of Astrée can be qualified according to DO-178B/C, ISO 26262, IEC 61508, EN-50128, the FDA Principles of Software Validation, and other safety standards.
 * [Helix QAC](https://www.perforce.com/products/helix-qac) - Code analyzer verifying compliance with coding standards such as MISRA and AUTOSAR. Certified for functional safety compliance.
 * [LDRA](https://ldra.com/aerospace-defence/capabilities/code-quality-review/) - Sets of Code Quality Review Tools.
@@ -403,7 +403,7 @@
 * [engbookspdf](https://www.engbookspdf.com/Automobile/) ![search] - Free access to about 35 automotive books.
 * [engbookspdf](http://www.engineering108.com/pages/Automobile_Engineering/Automobile-engineering-ebooks-free-download.html) ![search] - Free access to about 5 automotive books.
 * [eBooks-IT.org](https://ebooks-it.org/) ![search] - Online library for IT ebooks.
-* [Free Programming Books](https://github.com/sindresorhus/awesome) ⭐ 546,539 | 🐛 102 | 📅 2026-09-02 ![awesome]
+* [Free Programming Books](https://github.com/sindresorhus/awesome) ⭐ 562,788 | 🐛 101 | 📅 2026-09-02 ![awesome]
 
 ## Magazines
 
@@ -478,4 +478,4 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
